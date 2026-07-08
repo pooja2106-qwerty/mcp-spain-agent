@@ -5,6 +5,7 @@ import { createServer } from "./server.js";
 import { startHttpTransport } from "./transport/http.js";
 import { startStdioTransport } from "./transport/stdio.js";
 import { logger } from "./utils/logger.js";
+import "dotenv/config";
 
 const { values } = parseArgs({
   options: {

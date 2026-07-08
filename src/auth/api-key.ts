@@ -5,9 +5,9 @@ import crypto from "node:crypto";
  * Returns true when the MCP_API_KEY environment variable is set.
  */
 export function isApiKeyConfigured(): boolean {
+  console.log("MCP_API_KEY =", process.env.MCP_API_KEY);
   return !!process.env.MCP_API_KEY;
 }
-
 /**
  * Validate a candidate API key against the configured MCP_API_KEY.
  *
